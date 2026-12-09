@@ -21,9 +21,9 @@ public class ListaAttori {
 		System.out.println("Lista degli attori inseriti:");
 		 System.out.println(); // rigo vuoto
 		 // stampo l'array in forma di elenco
-		  for( String l : listaAttori) {
+		  for( String a : listaAttori) {
 			 
-			 System.out.println("*" + l);
+			 System.out.println("*" + a);
 		  }
 	
 	
