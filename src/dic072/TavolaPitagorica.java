@@ -5,15 +5,21 @@ public class TavolaPitagorica {
 	public static void main(String[] args) {
 			
 		
-		// ciclo for per le righe della tabella pittagorica
-		for (int i = 1; i <= 10; i++) {
+		for (int i = 1; i <= 10; i++) { //ciclo esterno per le righe
 			
 			 for(int r = 1; r<=10; r++) { // ciclo interno per le colonne
-				 System.out.print((i*r) + "");
-			
-				
-		} 
-		        System.out.println();
+				int prodotto = i*r;
+				if(prodotto <10) {
+					 System.out.print("   " +prodotto);
+				 }else if (prodotto <100) {
+					 System.out.print("  " +prodotto);
+				 }else {
+					 System.out.print(" " +prodotto);
+				 }
+			 }
+			 
+			 
+			  System.out.println();
 		}
 	}
 }

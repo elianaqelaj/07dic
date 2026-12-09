@@ -19,12 +19,13 @@ public class ListaAttori {
 	}
 	public void stampaLista() {// secondo metodo che stamperà la nostra lista
 		System.out.println("Lista degli attori inseriti:");
-		 // stampo l'array in forma di elenco
-		  for( int i = 0 ; i < listaAttori.size(); i++) {
-			 
-			 System.out.println("*" + listaAttori.get(i));
-		  }
 		 System.out.println(); // rigo vuoto
+		 // stampo l'array in forma di elenco
+		  for( String l : listaAttori) {
+			 
+			 System.out.println("*" + l);
+		  }
+	
 	
 	}
 }
